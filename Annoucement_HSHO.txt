@@ -1,8 +1,29 @@
-📢 WEEKLY SMALL UPDATE:
+📢 SERVER UPDATE ANNOUNCEMENT:
 
 BUG:
 
-FIXED: แก้ไขการยกเลิกอนิเมชั่นของผู้คุมทุกตัวเมื่อโดดหลุม
-FIXED: แก้ไขการยกเลิกอนิเมชั่นของราตรีหาก
-กดใช้คำสาปตอนบีบคอผู้มาเยือน
-FIXED: แก้ไขเสียงกรีดร้องผู้คุมดีเลย์เมื่อแท่นพิธีเสร็จ
+FIXED: แก้บัคคูลดาวน์ ยาสั่ง และ ลุงจัน
+FIXED: แก้บัคฟิสิกส์ทั้งหมดของเวโรน่า
+FIXED: แก้บัคเอฟเฟคดาบ Blade Of Immortality ของเวโรน่า
+FIXED: แก้ให้ Immortal Success ขึ้นตามปกติ
+FIXED: แก้บัคไม้หวาย amethyst ไม่ขึ้นบางครั้งที่ตี
+FIXED: แก้ Physics สกิน Victorian
+FIXED: แก้เสียงปักธูป ปักตะปู ให้ได้ยินแค่ผี
+FIXED: แก้บัคเสาไฟไม่มีแสง
+FIXED: แก้บัค PARTICLE ของคำสาป ยาสั่ง ให้ขึ้นแค่เฉพาะของยาสั่งเท่านั้น
+FIXED: แก้บัคอนิเมชั่นของ คามิโกะ เมื่อกดใช้คำสาป SPECTATOR
+
+SERVER SYSTEM:
+
+UPDATE: แก้การใช้ CPU กับ GPU ให้น้อยลง
+UPDATE: แก้ให้ระบบ PEER TO PEER ลด LATENCY ลงและเพิ่มความลื่นขึ้น
+UPDATE: OPTIMIZE SHADOW ให้กระตุกน้อยลง
+UPDATE: ลดพื้นที่ของไฟล์ให้เล็กลง
+
+SYSTEM REWORK:
+
+REWORK: คำสาปของ คามิโกะ
+REWORK: แสงแมพบางส่วน
+REWORK: ลบ PARTICLE P_Ambient_Dust ออกจากทุกแมพในเกม และ PARTICLE P_Raining ออกจากทุกแมพในเกมเช่นเดียวกัน
+REWORK: เพิ่ม STAMINA SYSTEM ให้บอททุกตัวภายในเกม
+REWORK: เพิ่มเสียง DIALOG ให้บอททุกตัวภายในเกม
